@@ -1,0 +1,16 @@
+[package]
+name = "wallhaven-desktop"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+blurhash = "0.2.3"
+bytes = "1.12.1"
+iced = { version = "0.14.0", features = ["advanced", "image", "sipper", "tokio", "wgpu", "tiny-skia", "wayland"] }
+moka = { version = "0.12.16", features = ["sync", "logging"] }
+reqwest = { version = "0.13.5", features = ["json", "query", "stream"] }
+serde = "1.0.229"
+serde-this-or-that = "0.5.0"
+serde_json = "1.0.154"
+sipper = "0.2.1"
+tokio = "1.54.1"
